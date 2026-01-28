@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+
+<style>
+#box{
+    position:relative;
+    width:640px;
+    height:480px;
+    margin:40px auto;
+    border:2px solid gold;
+    box-shadow:0 0 25px gold;
+}
+video, canvas{
+    width:640px;
+    height:480px;
+}
+canvas{
+    position:absolute;
+    top:0;
+    left:0;
+    pointer-events:none;
+}
+</style>
+
+<div id="box">
+    <!-- background video -->
+    <video id="video" autoplay muted playsinline></video>
+
+    <!-- overlay canvas -->
+    <canvas id="canvas"></canvas>
+</div>
+
+<!-- 🔥 MediaPipe CDN -->
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+<!-- main camera logic -->
+<script src="{{ url_for('static', filename='js/camera.js') }}"></script>
+
+{% endblock %}

@@ -1,0 +1,251 @@
+{% extends "base.html" %}
+{% block content %}
+
+<style>
+/* ================= GLOBAL THEME ================= */
+body{
+    background:#0a0f2f;
+    color:#ffffff;
+    font-family:'Segoe UI', sans-serif;
+    scroll-behavior:smooth;
+}
+
+/* ================= HERO / BANNER ================= */
+.hero{
+    height:90vh;
+    background:
+        linear-gradient(rgba(10,15,47,0.5), rgba(10,15,47,0.8)),
+        url("https://wallpapers.com/images/featured/doctor-strange-6es4yutxrbl0nas9.jpg");
+    background-size:cover;
+    background-position:center top;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    position:relative;
+}
+
+.hero h1{
+    font-size:64px;
+    color:#ffd700;
+    text-shadow:
+        0 0 10px #ffd700,
+        0 0 20px #ff4500,
+        0 0 30px #ffd700,
+        0 0 40px #ff4500;
+}
+
+.hero p{
+    font-size:22px;
+    color:#fff176;
+    margin:15px 0 30px;
+    text-shadow:0 0 15px #ff4500;
+}
+
+.hero button{
+    padding:16px 40px;
+    font-size:20px;
+    background:#ffd700;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    box-shadow:
+        0 0 20px #ffd700,
+        0 0 40px #ff4500;
+    transition:0.3s;
+}
+
+.hero button:hover{
+    background:#ff4500;
+    box-shadow:
+        0 0 30px #ffd700,
+        0 0 50px #ff4500;
+    color:#fff;
+}
+
+/* ================= ABOUT ================= */
+.about{
+    padding:60px 10%;
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    align-items:center;
+    background:#0b1947;
+    border-radius:20px;
+    box-shadow:0 0 50px rgba(255,215,0,0.3);
+}
+
+.about img{
+    width:180px;
+    border-radius:12px;
+    filter:drop-shadow(0 0 25px #ffd700);
+}
+
+.about-content{
+    max-width:600px;
+}
+
+.about h2{
+    color:#ffd700;
+    margin-bottom:15px;
+    text-shadow:0 0 10px #ff4500;
+}
+
+.about p{
+    line-height:1.7;
+    color:#f0e68c;
+}
+
+/* ================= CHARACTER CARDS ================= */
+.cards{
+    padding:60px 10%;
+    text-align:center;
+    background:#0a0f2f;
+}
+
+.cards h2{
+    color:#ffd700;
+    margin-bottom:30px;
+    text-shadow:0 0 15px #ff4500;
+}
+
+.card-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#0b1947;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:
+        0 0 25px rgba(255,215,0,0.3),
+        0 0 40px rgba(255,0,0,0.2);
+    transition:0.3s;
+    height:320px;
+    display:flex;
+    flex-direction:column;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 40px #ffd700,
+        0 0 50px #ff0000;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:12px;
+    color:#ffd700;
+    margin-top:auto;
+    text-shadow:0 0 8px #ff4500;
+}
+
+/* ================= POSTER ================= */
+.poster{
+    margin:60px 0;
+    text-align:center;
+}
+
+.poster img{
+    width:90%;
+    max-height:400px;
+    object-fit:cover;
+    border-radius:15px;
+    box-shadow:
+        0 0 30px #ffd700,
+        inset 0 0 60px rgba(0,0,0,0.4),
+        0 0 20px #ff4500;
+}
+
+/* ================= TESTIMONIAL ================= */
+.testimonial{
+    padding:50px 10%;
+    text-align:center;
+    background:#0b1947;
+    border-radius:20px;
+    box-shadow:0 0 50px rgba(255,215,0,0.3);
+}
+
+.testimonial h2{
+    color:#ffd700;
+    margin-bottom:20px;
+    text-shadow:0 0 10px #ff4500;
+}
+
+.testimonial p{
+    max-width:700px;
+    margin:auto;
+    font-style:italic;
+    color:#f0e68c;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width:768px){
+    .hero h1{font-size:48px;}
+    .hero p{font-size:18px;}
+    .card{height:280px;}
+    .card img{height:180px;}
+    .about{flex-direction:column; text-align:center;}
+    .about-content{max-width:100%;}
+    .poster img{max-height:300px;}
+}
+</style>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <div>
+        <h1>Doctor Strange AI Shield 🌀</h1>
+        <p>Gesture-Controlled Vision | Mystic Tech Meets AI</p>
+        <a href="/live"><button>Start Live</button></a>
+    </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="about">
+    <img src="https://t4.ftcdn.net/jpg/06/27/98/79/360_F_627987995_bpc6RuyDWITLAxFYHmpFaQHfEaE7M5PU.jpg" alt="Logo">
+    <div class="about-content">
+        <h2>About The Project</h2>
+        <p>
+            Doctor Strange AI Shield is a comic-inspired
+            computer vision project where hand gestures
+            summon a magical shield in real time.
+            Inspired by Marvel aesthetics and powered by AI.
+            This project demonstrates futuristic touchless
+            interaction for creative workspaces and presentations.
+        </p>
+    </div>
+</section>
+
+<!-- ================= CHARACTER CARDS ================= -->
+<section class="cards">
+    <h2>Multiverse Highlights</h2>
+    <div class="card-box">
+        <div class="card">
+            <img src="https://img-new.cgtrader.com/items/3198473/0977f54756/large/trail-light-animation-with-some-3d-model-3d-model-0977f54756.webp" alt="Mystic Shield">
+            <h3>Mystic Shield</h3>
+        </div>
+        <div class="card">
+            <img src="https://64.media.tumblr.com/57fa05ae01594c300a415948fb0c3d7a/tumblr_inline_pe1ofoErX01uyhiqa_1280.jpg" alt="Gesture Control">
+            <h3>Gesture Control</h3>
+        </div>
+        <div class="card">
+            <img src="https://t4.ftcdn.net/jpg/06/27/98/61/360_F_627986179_SkFPDgSYGz4JNB1fhzJANZiRwPOr0ciT.jpg" alt="AI Vision Power">
+            <h3>AI Vision Power</h3>
+        </div>
+    </div>
+</section>
+
+<!-- ================= POSTER ================= -->
+<section class="poster">
+    <img src="https://i.ytimg.com/vi/2b_61_RdOw8/maxresdefault.jpg" alt="Doctor Strange Poster">
+</section>
+
+{% endblock %}

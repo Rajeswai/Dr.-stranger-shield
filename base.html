@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Doctor Strange AI</title>
+<style>
+body{
+    margin:0;
+    background:#0b1c2d;
+    color:white;
+    font-family:'Segoe UI', sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+nav{
+    background:#132b45;
+    padding:15px 40px;
+    display:flex;
+    align-items:center;
+}
+nav a{
+    color:gold;
+    margin-right:25px;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+nav a:hover{
+    color:#00eaff;
+}
+
+/* ================= FOOTER ================= */
+footer{
+    background:linear-gradient(120deg, #132b45, #0b1c2d);
+    color:#f0e68c;
+    padding:60px 40px 30px 40px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    justify-content:space-between;
+}
+.footer-section{
+    flex:1;
+    min-width:200px;
+}
+.footer-section h3{
+    color:#ffd700;
+    margin-bottom:15px;
+    text-shadow:0 0 8px #ff4500,0 0 15px #ffd700;
+}
+.footer-section p, 
+.footer-section li, 
+.footer-section a{
+    color:#f0e68c;
+    font-size:14px;
+    line-height:1.7;
+    text-decoration:none;
+}
+.footer-section ul{
+    list-style:none;
+    padding:0;
+}
+.footer-section ul li{
+    margin-bottom:8px;
+}
+.footer-section ul li a:hover{
+    color:#00eaff;
+}
+.footer-social{
+    display:flex;
+    gap:15px;
+    margin-top:10px;
+}
+.footer-social a{
+    color:#ffd700;
+    font-size:18px;
+    transition:0.3s;
+}
+.footer-social a:hover{
+    color:#00eaff;
+}
+
+/* ================= COPYRIGHT ================= */
+.footer-bottom{
+    width:100%;
+    text-align:center;
+    margin-top:30px;
+    font-size:13px;
+    border-top:1px solid rgba(255,215,0,0.3);
+    padding-top:15px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width:768px){
+    footer{
+        flex-direction:column;
+        text-align:center;
+        gap:30px;
+    }
+    .footer-social{
+        justify-content:center;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<a href="/">Home</a>
+<a href="/live">Live</a>
+<a href="/about">About</a>
+<a href="/contact">Contact</a>
+</nav>
+
+{% block content %}{% endblock %}
+
+<footer>
+    <!-- ABOUT -->
+    <div class="footer-section">
+        <h3>About</h3>
+        <p>Doctor Strange AI Shield project brings comic-inspired magic to your screens using gesture-controlled AI & VFX.</p>
+    </div>
+
+    <!-- OFFICE -->
+    <div class="footer-section">
+        <h3>Office</h3>
+        <p>ITPL Road, Whitefield, Bangalore<br>Karnataka, PIN 560066, India</p>
+        <p>Email: avinashdm@outlook.com</p>
+        <p>Phone: +91-0123456789</p>
+    </div>
+
+    <!-- LINKS -->
+    <div class="footer-section">
+        <h3>Links</h3>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/live">Live</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- NEWSLETTER -->
+    <div class="footer-section">
+        <h3>Newsletter</h3>
+        <p>Enter your email to get latest updates:</p>
+        <input type="email" placeholder="Your Email" style="width:100%;padding:8px;border-radius:5px;border:none;margin-bottom:10px;">
+        <button style="width:100%;padding:8px;background:#ffd700;color:#0b1947;border:none;border-radius:5px;cursor:pointer;">Subscribe</button>
+
+        <!-- Social Icons -->
+        <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+        </div>
+    </div>
+
+</footer>
+
+<!-- FONT AWESOME CDN FOR ICONS -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</body>
+</html>

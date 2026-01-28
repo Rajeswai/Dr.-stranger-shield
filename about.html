@@ -1,0 +1,177 @@
+{% extends "base.html" %}
+{% block content %}
+
+<style>
+/* ================= GLOBAL ABOUT PAGE ================= */
+.about-page{
+    max-width:1100px;
+    margin:0 auto;
+    padding:0 20px 60px 20px;
+}
+
+/* ================= BANNER ================= */
+.about-banner{
+    width:100%;
+    height:250px;
+    background:
+        linear-gradient(rgba(10,15,47,0.5), rgba(10,15,47,0.8)),
+        url("https://www.hollywoodreporter.com/wp-content/uploads/2020/09/Doctor-Strange-Photofest-H-2020-1601504268.jpg?w=1296&h=730&crop=1");
+    background-size:cover;
+    background-position:center;
+    border-radius:15px;
+    margin-bottom:50px;
+    box-shadow:0 0 50px #ffd700,0 0 60px #ff4500 inset;
+}
+
+/* ================= ABOUT US ================= */
+.about-section{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:30px;
+    margin-bottom:50px;
+    background:#0b1947;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 40px #ffd700,0 0 60px rgba(255,0,0,0.3);
+}
+.about-section img{
+    width:200px;
+    border-radius:15px;
+    object-fit:cover;
+    box-shadow:0 0 25px #ffd700,0 0 35px #ff4500;
+}
+.about-section .text{
+    flex:1;
+    min-width:250px;
+}
+.about-section .text h2{
+    color:#ffd700;
+    font-size:34px;
+    margin-bottom:15px;
+    text-shadow:0 0 10px #ff4500,0 0 15px #ffd700;
+}
+.about-section .text p{
+    color:#f0e68c;
+    font-size:17px;
+    line-height:1.7;
+}
+
+/* ================= MISSION/VISION/GOALS ================= */
+.about-item{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    margin-bottom:40px;
+    flex-wrap:wrap;
+    background:#0a0f2f;
+    padding:25px 20px;
+    border-radius:15px;
+    box-shadow:0 0 35px #ffd700,0 0 50px #ff4500;
+}
+.about-item img{
+    width:150px; /* boro korlam */
+    height:150px;
+    border-radius:15px;
+    object-fit:cover;
+    box-shadow:0 0 25px #ffd700,0 0 40px #ff4500;
+}
+.about-item-content{
+    flex:1;
+    min-width:250px;
+}
+.about-item-content h3{
+    color:#ffd700;
+    font-size:28px;
+    margin-bottom:12px;
+    text-shadow:0 0 10px #ff4500,0 0 20px #ffd700;
+}
+.about-item-content p, .about-item-content ul{
+    color:#f0e68c;
+    font-size:17px;
+    line-height:1.7;
+}
+.about-item-content ul li{
+    margin-bottom:10px;
+    text-shadow:0 0 6px #ff4500;
+}
+
+.tagline{
+    text-align:center;
+    font-size:20px;
+    color:#ffd700;
+    text-shadow:0 0 12px #ff4500,0 0 25px #ffd700;
+    margin-top:30px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width:768px){
+    .about-section, .about-item{
+        flex-direction:column;
+        text-align:center;
+    }
+    .about-section img, .about-item img{
+        width:80%;
+        height:auto;
+        margin-bottom:15px;
+    }
+    .about-item-content h3{font-size:24px;}
+    .about-item-content p, .about-item-content ul li{font-size:16px;}
+    .about-banner{height:200px;}
+}
+</style>
+
+<div class="about-page">
+
+    <!-- ================= BANNER ================= -->
+    <div class="about-banner"></div>
+
+    <!-- ================= ABOUT US ================= -->
+    <div class="about-section">
+        <img src="https://t4.ftcdn.net/jpg/06/27/98/79/360_F_627987995_bpc6RuyDWITLAxFYHmpFaQHfEaE7M5PU.jpg" alt="Logo">
+        <div class="text">
+            <h2>About This Project</h2>
+            <p>
+                Doctor Strange AI Shield is a comic-inspired computer vision project where hand gestures
+                summon a magical shield in real time. Inspired by Marvel aesthetics and powered by AI.
+            </p>
+        </div>
+    </div>
+
+    <!-- ================= MISSION ================= -->
+    <div class="about-item">
+        <div class="about-item-content">
+            <h3>Mission</h3>
+            <p>To create an immersive gesture-controlled AI experience combining magic-inspired VFX with real-time hand tracking.</p>
+        </div>
+        <img src="https://cdn-icons-png.flaticon.com/512/2850/2850508.png" alt="Mission Icon">
+    </div>
+
+    <!-- ================= VISION ================= -->
+    <div class="about-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/888/888879.png" alt="Vision Icon">
+        <div class="about-item-content">
+            <h3>Vision</h3>
+            <p>Enable touchless, creative interaction between humans and AI-powered digital effects, bringing comic-inspired magic to life.</p>
+        </div>
+    </div>
+
+    <!-- ================= GOALS ================= -->
+    <div class="about-item">
+        <div class="about-item-content">
+            <h3>Goals</h3>
+            <ul>
+                <li>Real-time hand gesture tracking</li>
+                <li>Comic-inspired visual effects (VFX)</li>
+                <li>Hardware + software integration</li>
+                <li>User-friendly AI interaction</li>
+            </ul>
+        </div>
+        <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png" alt="Goals Icon">
+    </div>
+
+    <div class="tagline">✨ Magic meets AI — your gestures are the shield! ✨</div>
+
+</div>
+
+{% endblock %}
